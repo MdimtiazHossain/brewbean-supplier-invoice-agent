@@ -1,5 +1,9 @@
 # Brew & Bean supplier invoice agent (Python + Claude)
 
+> **For store owners:** catch overcharges, duplicate bills and maths mistakes before you pay a supplier. Drop in PDFs or phone photos; you approve every payment.
+>
+> **Tested:** 12/12 invoices flagged correctly, 132/132 fields read right · **Built with:** Python, Claude API (vision + structured output)
+
 An AI agent for the accounts side of a small online coffee store (a **demo store**, Brew & Bean Coffee Co.; every supplier and
 invoice here is made up). Drop supplier invoices in a folder, as **PDFs or phone photos**, and in about 2 seconds each it:
 
@@ -8,7 +12,7 @@ invoice here is made up). Drop supplier invoices in a folder, as **PDFs or phone
 3. flags anything wrong: duplicate, wrong maths, more quantity or a higher price than the PO, unknown supplier, missing PO
 4. shows everything on a **review page**, the invoice next to what was read, where a person approves or rejects
 
-Nothing is paid automatically. An invoice with flags can only be approved after ticking "I checked the flags", and a second copy
+Nothing is paid automatically. An invoice with flags can only be approved after ticking "I checked these problems", and a second copy
 of an invoice that is already approved can't be approved at all. Approved invoices go to `work/approved.csv`, ready to import
 into the accounting app.
 
@@ -102,5 +106,17 @@ eval/run_eval.py    accuracy check
 tests/              13 tests
 ```
 
-Built by Imtiaz H. as a portfolio project. Want this for your store's invoices (QuickBooks, Xero or a Google Sheet at the end)?
-Get in touch.
+---
+
+### Part of the Brew & Bean AI toolkit
+
+Four AI agents built around one demo online store. All data is made up; every score comes from a test set in the repo.
+
+| Project | What it does for a store owner |
+| --- | --- |
+| [Store support agent](https://github.com/MdimtiazHossain/brewbean-store-support-agent) | Answers customers 24/7, looks up orders safely, hands hard cases to a person |
+| [Wholesale lead agent](https://github.com/MdimtiazHossain/brewbean-wholesale-lead-agent) | Sorts wholesale inquiries, prices them, drafts replies you approve |
+| [Supplier invoice agent](https://github.com/MdimtiazHossain/brewbean-supplier-invoice-agent) | Reads supplier invoices, catches overcharges and duplicates before you pay |
+| [Store assistant for Claude (MCP)](https://github.com/MdimtiazHossain/brewbean-store-mcp) | Ask Claude about orders, stock and sales in plain English |
+
+Want one of these for your store? Contact Imtiaz H. on Upwork or Fiverr.
