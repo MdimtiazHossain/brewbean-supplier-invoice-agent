@@ -1,0 +1,6 @@
+supplier_id,name,aliases,currency,payment_terms_days,po_required,approved
+S01,Andes Green Coffee Importers,Andes Green Coffee;Andes Importers,USD,30,yes,yes
+S02,PacBag Packaging Co.,PacBag;PacBag Packaging,USD,15,yes,yes
+S03,Cascade Freight & Logistics,Cascade Freight;Cascade Logistics,USD,30,no,yes
+S04,Roastworks Equipment Service,Roastworks,USD,0,no,yes
+S05,Hamilton Labels Inc.,Hamilton Labels,CAD,30,yes,yes

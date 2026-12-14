@@ -1,0 +1,9 @@
+po_number,supplier_id,item,qty,unit,unit_price
+PO-1041,S01,Colombia Huila green coffee,660,lb,6.85
+PO-1041,S01,Brazil Cerrado green coffee,1320,lb,5.40
+PO-1042,S02,12 oz valve bags kraft,5000,each,0.18
+PO-1042,S02,5 lb wholesale bags,400,each,0.95
+PO-1043,S01,Ethiopia Yirgacheffe green coffee,1320,lb,8.10
+PO-1044,S05,Round labels 3 in,10000,each,0.042
+PO-1045,S01,Guatemala Antigua green coffee,660,lb,7.95
+PO-1046,S02,12 oz valve bags kraft,3000,each,0.18

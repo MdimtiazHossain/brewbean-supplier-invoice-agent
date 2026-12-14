@@ -1,0 +1,13 @@
+file,fields_wrong,expected_flags,got_flags,flags_ok,seconds,input_tokens,output_tokens
+andes-A-2291.pdf,,,,True,3.52,3602,236
+andes-A-2304.pdf,,qty_over_po,qty_over_po,True,1.95,3579,192
+andes-A-2317.pdf,,price_over_po,price_over_po,True,1.7,3572,186
+cascade-CF-88120.pdf,,duplicate,duplicate,True,2.73,3599,402
+cascade-CF-88231.pdf,,,,True,2.31,3599,234
+hamilton-HL-0912.pdf,,,,True,2.02,3591,182
+hamilton-HL-0920.pdf,,po_not_found,po_not_found,True,1.98,3591,182
+pacbag-PB-5578-copy.pdf,,duplicate,,False,2.31,3614,251
+pacbag-PB-5578.pdf,,,duplicate,False,2.39,3593,368
+pacbag-PB-5601-photo.jpg,,,,True,1.73,3283,181
+quickprint-QP-77.pdf,,unknown_supplier,unknown_supplier,True,1.72,3554,179
+roastworks-RW-3310.pdf,,math_error,math_error,True,2.8,3607,455

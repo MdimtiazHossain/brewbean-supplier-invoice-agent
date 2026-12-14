@@ -1,0 +1,24 @@
+[project]
+name = "brewbean-invoice-agent"
+version = "1.0.0"
+description = "Reads supplier invoices (PDF or photo) with Claude, checks them against suppliers, purchase orders and past payments, and shows them on a review page for approval."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.20,<3", "pydantic>=2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "reportlab>=4", "pillow>=10"]
+tools = ["reportlab>=4", "pillow>=10"]
+
+[project.scripts]
+invoice-agent = "invoice_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

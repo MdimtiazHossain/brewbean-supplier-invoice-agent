@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "file": "andes-A-2291.pdf",
+    "supplier_id": "S01",
+    "supplier_name": "Andes Green Coffee Importers",
+    "invoice_number": "A-2291",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "po_number": "PO-1041",
+    "currency": "USD",
+    "subtotal": 11649.0,
+    "tax": 0.0,
+    "shipping": 185.0,
+    "total": 11834.0,
+    "line_count": 2,
+    "expected_flags": []
+  },
+  {
+    "id": 2,
+    "file": "andes-A-2304.pdf",
+    "supplier_id": "S01",
+    "supplier_name": "Andes Green Coffee Importers",
+    "invoice_number": "A-2304",
+    "invoice_date": "2026-12-04",
+    "due_date": "2027-01-03",
+    "po_number": "PO-1043",
+    "currency": "USD",
+    "subtotal": 11340.0,
+    "tax": 0.0,
+    "shipping": 120.0,
+    "total": 11460.0,
+    "line_count": 1,
+    "expected_flags": [
+      "qty_over_po"
+    ]
+  },
+  {
+    "id": 3,
+    "file": "pacbag-PB-5578.pdf",
+    "supplier_id": "S02",
+    "supplier_name": "PacBag Packaging Co.",
+    "invoice_number": "PB-5578",
+    "invoice_date": "2026-12-02",
+    "due_date": "2026-12-17",
+    "po_number": "PO-1042",
+    "currency": "USD",
+    "subtotal": 1280.0,
+    "tax": 0.0,
+    "shipping": 64.0,
+    "total": 1344.0,
+    "line_count": 2,
+    "expected_flags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 4,
+    "file": "pacbag-PB-5578-copy.pdf",
+    "supplier_id": "S02",
+    "supplier_name": "PacBag Packaging Co.",
+    "invoice_number": "PB-5578",
+    "invoice_date": "2026-12-02",
+    "due_date": "2026-12-17",
+    "po_number": "PO-1042",
+    "currency": "USD",
+    "subtotal": 1280.0,
+    "tax": 0.0,
+    "shipping": 64.0,
+    "total": 1344.0,
+    "line_count": 2,
+    "expected_flags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 5,
+    "file": "cascade-CF-88231.pdf",
+    "supplier_id": "S03",
+    "supplier_name": "Cascade Freight & Logistics",
+    "invoice_number": "CF-88231",
+    "invoice_date": "2026-12-05",
+    "due_date": "2027-01-04",
+    "po_number": null,
+    "currency": "USD",
+    "subtotal": 431.0,
+    "tax": 0.0,
+    "shipping": 0,
+    "total": 431.0,
+    "line_count": 2,
+    "expected_flags": []
+  },
+  {
+    "id": 6,
+    "file": "cascade-CF-88120.pdf",
+    "supplier_id": "S03",
+    "supplier_name": "Cascade Freight & Logistics",
+    "invoice_number": "CF-88120",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "po_number": null,
+    "currency": "USD",
+    "subtotal": 412.5,
+    "tax": 0.0,
+    "shipping": 0,
+    "total": 412.5,
+    "line_count": 2,
+    "expected_flags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 7,
+    "file": "roastworks-RW-3310.pdf",
+    "supplier_id": "S04",
+    "supplier_name": "Roastworks Equipment Service",
+    "invoice_number": "RW-3310",
+    "invoice_date": "2026-12-06",
+    "due_date": "2026-12-06",
+    "po_number": null,
+    "currency": "USD",
+    "subtotal": 607.0,
+    "tax": 48.56,
+    "shipping": 0,
+    "total": 650.0,
+    "line_count": 3,
+    "expected_flags": [
+      "math_error"
+    ]
+  },
+  {
+    "id": 8,
+    "file": "hamilton-HL-0912.pdf",
+    "supplier_id": "S05",
+    "supplier_name": "Hamilton Labels Inc.",
+    "invoice_number": "HL-0912",
+    "invoice_date": "2026-12-03",
+    "due_date": "2027-01-02",
+    "po_number": "PO-1044",
+    "currency": "CAD",
+    "subtotal": 420.0,
+    "tax": 21.0,
+    "shipping": 38.0,
+    "total": 479.0,
+    "line_count": 1,
+    "expected_flags": []
+  },
+  {
+    "id": 9,
+    "file": "quickprint-QP-77.pdf",
+    "supplier_id": null,
+    "supplier_name": "QuickPrint Promo LLC",
+    "invoice_number": "QP-77",
+    "invoice_date": "2026-12-07",
+    "due_date": "2026-12-14",
+    "po_number": null,
+    "currency": "USD",
+    "subtotal": 300.0,
+    "tax": 0.0,
+    "shipping": 25.0,
+    "total": 325.0,
+    "line_count": 1,
+    "expected_flags": [
+      "unknown_supplier"
+    ]
+  },
+  {
+    "id": 10,
+    "file": "andes-A-2317.pdf",
+    "supplier_id": "S01",
+    "supplier_name": "Andes Green Coffee Importers",
+    "invoice_number": "A-2317",
+    "invoice_date": "2026-12-08",
+    "due_date": "2027-01-07",
+    "po_number": "PO-1045",
+    "currency": "USD",
+    "subtotal": 5544.0,
+    "tax": 0.0,
+    "shipping": 95.0,
+    "total": 5639.0,
+    "line_count": 1,
+    "expected_flags": [
+      "price_over_po"
+    ]
+  },
+  {
+    "id": 11,
+    "file": "pacbag-PB-5601-photo.jpg",
+    "supplier_id": "S02",
+    "supplier_name": "PacBag Packaging Co.",
+    "invoice_number": "PB-5601",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-24",
+    "po_number": "PO-1046",
+    "currency": "USD",
+    "subtotal": 540.0,
+    "tax": 0.0,
+    "shipping": 48.0,
+    "total": 588.0,
+    "line_count": 1,
+    "expected_flags": []
+  },
+  {
+    "id": 12,
+    "file": "hamilton-HL-0920.pdf",
+    "supplier_id": "S05",
+    "supplier_name": "Hamilton Labels Inc.",
+    "invoice_number": "HL-0920",
+    "invoice_date": "2026-12-10",
+    "due_date": "2027-01-09",
+    "po_number": "PO-1099",
+    "currency": "CAD",
+    "subtotal": 190.0,
+    "tax": 9.5,
+    "shipping": 30.0,
+    "total": 229.5,
+    "line_count": 1,
+    "expected_flags": [
+      "po_not_found"
+    ]
+  }
+]
